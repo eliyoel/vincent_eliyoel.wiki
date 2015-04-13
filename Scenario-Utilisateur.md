@@ -3,5 +3,5 @@ En tant que utilisateur
 - identification (mode non visiteur)
 * Test fonctionnel
 Le visiteur peut passer un test et obtenir a la fin son score. Ainsi il peut mesurer son niveau
-	1	Test identifié par 1 url (cd glossaire)
+	1	Test identifié par 1 url du QCM (cf glossaire)
 		Test resultat (avec note finale)
