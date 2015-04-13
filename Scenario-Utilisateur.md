@@ -10,6 +10,8 @@ Le visiteur peut passer un test et obtenir a la fin son score. Ainsi il peut mes
 
 * Test Fonctionnel 
 LE joueur peut passer 1 test ? par ? 
-1. Il peut revenir aux questions precedentes
+1. Il peut revenir aux questions précédentes
 2. Il peut abandonner
+3. Test minuté
+
 
