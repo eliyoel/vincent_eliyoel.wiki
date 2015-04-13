@@ -1,7 +1,7 @@
 Role
 En tant que utilisateur
 - identification (mode non visiteur)
-1 Test fonctionnel
+* Test fonctionnel
 
 - choix mode mode  
 	1	Test apprentissage (avec reponse immediate)
