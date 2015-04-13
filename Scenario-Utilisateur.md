@@ -7,3 +7,9 @@ Le visiteur peut passer un test et obtenir a la fin son score. Ainsi il peut mes
 2. Toutes les questions sont affichées
 3. Si une question n'a pas de reponse avertir
 4. Une réponse unique par question
+
+* Test Fonctionnel 
+LE joueur peut passer 1 test ? par ? 
+1. Il peut revenir aux questions precedentes
+2. Il peut abandonner
+
