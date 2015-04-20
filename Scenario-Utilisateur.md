@@ -15,4 +15,5 @@ Le joueur peut passer 1 test ? par ?
 
 * Test Fonctionnel de selection
 1. 1. Le joueur s'identifie
-1. 2. Il a un delai maxi de reponse
+2. 2. Il a un delai maxi de reponse
+3. 3. Il obtient la reponse exacte a chaque question
