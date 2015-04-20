@@ -12,7 +12,7 @@ Le joueur peut passer 1 test ? par ?
 1. 1. Il peut revenir aux questions précédentes
 2. 2. Il peut abandonner
 3. 3. Test minuté
-4. 4. Il peut publier sur twitter les questions non repondues
+4. 4. Il peut publier sur twitter les questions non répondues
 
 * Test Fonctionnel de selection
 1. 1. Le joueur s'identifie
