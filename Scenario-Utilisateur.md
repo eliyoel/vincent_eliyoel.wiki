@@ -17,4 +17,4 @@ Le joueur peut passer 1 test ? par ?
 1. 1. Le joueur s'identifie
 2. 2. Il a un delai maxi de reponse
 3. 3. Il obtient la reponse exacte a chaque question
-4.4. Il a obtenu 20 bonnes réponses
+4. 4. Il a obtenu 20 bonnes réponses
