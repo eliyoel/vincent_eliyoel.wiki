@@ -11,4 +11,8 @@ Le visiteur peut passer un test et obtenir a la fin son score. Ainsi il peut mes
 Le joueur peut passer 1 test ? par ? 
 1. 1. Il peut revenir aux questions précédentes
 1. 2. Il peut abandonner
-1. 3. Test minuté
+1. 3.Test minuté
+
+* Test Fonctionnel de selection
+1. 1. Le joueur s'identifie
+1. 2. Il a un delai maxi de reponse
