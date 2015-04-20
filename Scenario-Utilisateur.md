@@ -4,8 +4,8 @@ En tant que utilisateur
 Le visiteur peut passer un test et obtenir a la fin son score. Ainsi il peut mesurer son niveau
 1. 1. Test identifié par 1 url du QCM ou du Test (cf glossaire)
 1. 2. Toutes les questions sont affichées (comment charger questionnaire)
-1. 3 Si une question n'a pas de reponse avertir
-1. 4 Une réponse unique par question
+1. 3. Si une question n'a pas de reponse avertir
+1. 4. Une réponse unique par question
 
 * Test Fonctionnel 
 Le joueur peut passer 1 test ? par ? 
