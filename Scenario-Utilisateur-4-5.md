@@ -3,4 +3,7 @@
 1. 2 J'accepte les Termes et les Conditions Générales
 1. 3 Je confirme pour recevoir une invitation pour les tests sélectionnés à l'adresse de mail indiquée
 
-
+* Scenario de test formulaire de selection de type 
+1. 1 La couleur du cheval est elle proposée ?
+1. 2 le choix porte sur une string ou un numero ?
+1. 3 la couleur est elle une string ou caractere?
