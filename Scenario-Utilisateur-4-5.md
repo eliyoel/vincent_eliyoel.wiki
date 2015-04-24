@@ -7,3 +7,7 @@
 1. 1 La couleur du cheval est elle proposée ?
 1. 2 le choix porte sur une string ou un numero ?
 1. 3 la couleur est elle une string ou caractere?
+
+* Scenario de choix du test selon le niveau (medium, advanced)
+1. Je suis déja identifié dans la base utilisateur
+1. j'ai deja passe le niveau inferieur
