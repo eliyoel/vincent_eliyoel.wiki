@@ -1,6 +1,6 @@
-rajouter 3 autres scnérios , dont le scnério é commencé.
+rajouter 3 autres scénarios , dont le scénario 2 commencé.
 il faut que ce soit les 4 scénarios les plus importants.
 On peut faire : 
 le test minuté etc.
 
-Egalement, incoropration d'une question : le cheval blanc d'henri 4
+Egalement, incorporation d'une question : le cheval blanc d'henri 4
