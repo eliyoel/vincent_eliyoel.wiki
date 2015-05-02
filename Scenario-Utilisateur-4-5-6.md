@@ -9,6 +9,7 @@
 * 2 le choix porte sur une string ou un numero ?
 * 3 la couleur est elle une string ou caractere?
 
-# Scenario de choix du test selon le niveau (medium, advanced)
+# Scenario de **choix du test selon le niveau** (medium, advanced)
 + 1 Je suis déja identifié dans la base utilisateur
 + 2 j'ai deja passe le niveau inferieur
++ 3 Le thème du questionnaire est multi-niveau
